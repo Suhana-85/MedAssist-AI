@@ -1,0 +1,14 @@
+Flask
+Flask-SQLAlchemy
+Werkzeug
+pandas
+scikit-learn
+numpy
+joblib
+pyserial
+torch
+torchvision
+Pillow
+google-genai
+python-dotenv
+pytest
